@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario de Coñecemento e Expectativas: Reunión Inicial con Familias</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #e6f7ff; /* Fondo máis suave */
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 76, 153, 0.2);
+        }
+        h1 {
+            color: #004c99;
+            text-align: center;
+            border-bottom: 3px solid #004c99;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            font-size: 1.8em;
+        }
+        h2 {
+            color: #333;
+            font-size: 1.3em;
+            margin-top: 0;
+            border-left: 5px solid #004c99;
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+        .section-title {
+            color: #0066cc;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        .question-group {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #b3d9ff;
+            border-radius: 8px;
+            background-color: #f0f8ff;
+        }
+        legend {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+        .option {
+            margin: 8px 0;
+        }
+        label {
+            display: block;
+        }
+        textarea {
+            width: 98%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-top: 5px;
+        }
+        .submit-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background-color 0.3s;
+        }
+        .submit-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Cuestionario de Coñecemento e Expectativas sobre Apoios Educativos</h1>
+    <h2>Benvidas Familias: Establecendo a Alianza Escola-Fogar</h2>
+    
+    <p>Este breve cuestionario axudaranos a coñecer mellor a súa experiencia e as súas expectativas con respecto ao Plan de Apoios do seu fillo/a e a coordinar mellor o noso traballo conxunto.</p>
+
+    <form id="test-familias">
+
+        <div class="section-title">SECCIÓN 1: Coñecemento sobre Procesos Educativos</div>
+        
+        <fieldset class="question-group">
+            <legend>1. ¿Que documento oficial é o que contén os obxectivos específicos, as estratexias e os apoios que recibirá o seu fillo/a no centro educativo?</legend>
+            <div class="option">
+                <input type="radio" id="q1a" name="question1" value="a">
+                <label for="q1a">O Informe Médico do Pediatra.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q1b" name="question1" value="b">
+                <label for="q1b">O Plan de Apoio Individualizado (API) ou a Adaptación Curricular.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q1c" name="question1" value="c">
+                <label for="q1c">O Regulamento de Réxime Interno do centro.</label>
+            </div>
+        </fieldset>
+
+        <fieldset class="question-group">
+            <legend>2. ¿Cal é o obxectivo principal de utilizar **pictogramas** (como os símbolos ARASAAC) para a comunicación e as rutinas no fogar e na escola?</legend>
+            <div class="option">
+                <input type="radio" id="q2a" name="question2" value="a">
+                <label for="q2a">Substituír o uso da linguaxe oral.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q2b" name="question2" value="b">
+                <label for="q2b">Axudar á comprensión e ofrecer unha vía de expresión funcional que reduce a frustración.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q2c" name="question2" value="c">
+                <label for="q2c">Adestrar a motricidade fina.</label>
+            </div>
+        </fieldset>
+
+        <fieldset class="question-group">
+            <legend>3. O especialista chamado **Terapeuta Ocupacional (TO)** traballa principalmente con:</legend>
+            <div class="option">
+                <input type="radio" id="q3a" name="question3" value="a">
+                <label for="q3a">A intervención na fala e a pronuncia.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q3b" name="question3" value="b">
+                <label for="q3b">O desenvolvemento da **autonomía** nas actividades da vida diaria (vestirse, comer, aseo) e a integración sensorial.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q3c" name="question3" value="c">
+                <label for="q3c">Avaliación do Cociente Intelectual (CI).</label>
+            </div>
+        </fieldset>
+        
+        <div class="section-title">SECCIÓN 2: Participación e Expectativas Familiares</div>
+
+        <fieldset class="question-group">
+            <legend>4. ¿Con que frecuencia lle gustaría reunirse co titor/a e o equipo de apoio (Orientador/a, Mestra de Apoio) para avaliar o progreso e planificar estratexias conxuntas?</legend>
+            <div class="option">
+                <input type="radio" id="q4a" name="question4" value="a">
+                <label for="q4a">Só ao comezo e ao final do curso.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q4b" name="question4" value="b">
+                <label for="q4b">Trimestralmente (coas notas) e cando haxa algún problema grave.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q4c" name="question4" value="c">
+                <label for="q4c">Cada 4-6 semanas (coordinación frecuente) e comunicación rápida por vías curtas (Axenda/email).</label>
+            </div>
+        </fieldset>
+
+        <fieldset class="question-group">
+            <legend>5. ¿Que áreas de apoio pensa que pode traballar o seu fillo/a de forma máis efectiva no **fogar**, coa súa guía e os recursos visuais que lle proporcionemos?</legend>
+            <div class="option">
+                <input type="radio" id="q5a" name="question5" value="a">
+                <label for="q5a">Habilidades puramente académicas (lectura, matemáticas).</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q5b" name="question5" value="b">
+                <label for="q5b">Autonomía (vestido, comida, hixiene) e o mantemento de rutinas con axendas visuais.</label>
+            </div>
+            <div class="option">
+                <input type="radio" id="q5c" name="question5" value="c">
+                <label for="q5c">Intervención en fonemas e problemas de fala complexos.</label>
+            </div>
+        </fieldset>
+
+        <fieldset class="question-group">
+            <legend>6. ¿Cal é o obxectivo máis importante que lle gustaría acadar para o seu fillo/a neste curso académico (a súa maior preocupación ou expectativa)?</legend>
+            <div class="option">
+                <textarea id="q6" name="question6" rows="4" placeholder="Exprese aquí as súas expectativas..."></textarea>
+            </div>
+        </fieldset>
+
+        <fieldset class="question-group">
+            <legend>7. ¿Hai algún recurso, ferramenta ou estratexia que xa estea a utilizar no fogar e que sexa especialmente efectiva co seu fillo/a?</legend>
+            <div class="option">
+                <textarea id="q7" name="question7" rows="4" placeholder="Mencione calquera recurso útil (ex: tablet, xogos concretos, apps, etc.)."></textarea>
+            </div>
+        </fieldset>
+
+        <button type="submit" class="submit-button">Rematar o Cuestionario (Para a Escola)</button>
+    </form>
+</div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
